@@ -43,3 +43,17 @@ document.addEventListener('DOMContentLoaded', function() {
         observer.observe(section);
     });
 });
+// Mobile Navigation Toggle
+function toggleNav() {
+    const navMenu = document.querySelector('.nav-menu');
+    const navToggle = document.querySelector('.nav-toggle');
+    navMenu.classList.toggle('active');
+    navToggle.classList.toggle('active');
+}
+
+function closeNav() {
+    const navMenu = document.querySelector('.nav-menu');
+    const navToggle = document.querySelector('.nav-toggle');
+    navMenu.classList.remove('active');
+    navToggle.classList.remove('active');
+}
